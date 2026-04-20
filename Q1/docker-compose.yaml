@@ -1,5 +1,0 @@
-services:
-  web:
-    image: q1:1.0
-    ports:
-      - "5001:5000"
