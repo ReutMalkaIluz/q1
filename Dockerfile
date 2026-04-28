@@ -4,6 +4,7 @@ WORKDIR /app
 
 COPY requirements.txt .
 
+RUN mkdir -p /app/logs
 RUN pip install -r requirements.txt
 
 COPY . .
